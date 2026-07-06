@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Songs Gallery</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#1f2937;
+    color:#fff;
+    padding:20px;
+    text-align:center;
+}
+
+header p{
+    margin-top:8px;
+}
+
+nav{
+    background:#374151;
+    text-align:center;
+    padding:12px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    background:linear-gradient(to right,#0f172a,#4f46e5);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.gallery{
+    max-width:1200px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:18px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#1f2937;
+}
+
+.card p{
+    color:#555;
+    line-height:1.6;
+    font-size:15px;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 18px;
+    border:none;
+    background:#4f46e5;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#3730a3;
+}
+
+footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>🎵 Movie Songs Gallery</h1>
+<p>Explore Popular Songs from Iconic Movies</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Latest Songs</a>
+<a href="#">Top Hits</a>
+<a href="#">Albums</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Feel the Music</h1>
+<p>Discover unforgettable movie songs from different genres and decades.</p>
+</section>
+
+<section class="gallery">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=11" alt="Movie Song">
+<div class="card-content">
+<h3>Romantic Melody</h3>
+<p>A beautiful love song that became an instant chart-topper from a blockbuster movie.</p>
+<button>Listen Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=12" alt="Movie Song">
+<div class="card-content">
+<h3>Dance Anthem</h3>
+<p>An energetic dance number loved by audiences and perfect for celebrations.</p>
+<button>Listen Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=13" alt="Movie Song">
+<div class="card-content">
+<h3>Emotional Ballad</h3>
+<p>A soulful track featuring touching lyrics and memorable cinematic moments.</p>
+<button>Listen Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=14" alt="Movie Song">
+<div class="card-content">
+<h3>Action Theme</h3>
+<p>An exciting soundtrack that perfectly matches thrilling action sequences.</p>
+<button>Listen Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=15" alt="Movie Song">
+<div class="card-content">
+<h3>Classic Evergreen</h3>
+<p>A timeless movie song cherished across generations for its beautiful composition.</p>
+<button>Listen Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=16" alt="Movie Song">
+<div class="card-content">
+<h3>Festival Song</h3>
+<p>A colorful and joyful soundtrack that captures the spirit of celebration.</p>
+<button>Listen Now</button>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>&copy; 2026 Movie Songs Gallery. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
